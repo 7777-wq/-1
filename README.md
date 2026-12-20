@@ -12,3 +12,6 @@ Open the file and make your required changes.
 Commit your edits and click Publish to save. 
 Preview the rendered README to verify your updates. 
 Contact a team member if you lack editing permission.
+## Guides
+- [Quick start](quick-start.md)
+- [User guide](user-guide.md)
