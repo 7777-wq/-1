@@ -11,5 +11,4 @@
 5. Enter the collaborator’s GitHub username into the input box.
 6. Select a permission role for this user, then send the invitation.
 ### Check the result
-### Check the result
-An invitation email is sent to the user’s GitHub‑linked mailbox. On the Collaborators page, you can see the pending invitation listed. After the invitee accepts the invitation, their username appears under active collaborators.
+An invitation email is sent to the user’s GitHub‑linked mailbox. You can view pending invitations on the Collaborators page. Once accepted, the collaborator name appears under active collaborators.
