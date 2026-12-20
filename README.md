@@ -19,3 +19,7 @@ Contact a team member if you lack editing permission.
 - [Quick start](quick-start.md)
 - Reference: GitHub Hello World tutorial <https://docs.github.com/en/get-started/using-github/hello-world>
 I place prerequisites before numbered steps so readers know requirements before they begin the task.
+## Guides
+- [Quick start](quick-start.md)
+- [User guide](user-guide.md)
+- [FAQ](faq.md)
